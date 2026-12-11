@@ -338,3 +338,9 @@
   338  whoami > Me.txt
   339  cat Me.txt
   340  history > History.txt
+  341  cat History.txt
+  342  git add Me.txt History.txt
+  343  git commit -m "Add Me and History files"
+  344  git push origin main
+  345  whoami > Me.txt
+  346  history > History.txt
